@@ -14,6 +14,8 @@ Final-year BSc Artificial Intelligence student at Vrije Universiteit Amsterdam. 
 
 Open to internships in the Netherlands in 2027: AI engineering, software engineering or full-stack web development, and a bachelor thesis internship.
 
+**Hackathons (Nov 2026):** winner of the Bytes & Bites Hackathon with phi_guard (team of 2) · 2nd place, Patterno track, MAIN AI Hackathon 2026 with Watchtower (team of 4).
+
 ## Research
 
 | Preprint | Authors | Links |
@@ -28,6 +30,7 @@ Both are preprints on Preprints.org and are not peer-reviewed. Full list on [Res
 | Project | What it is | Result |
 |---|---|---|
 | [self-healing-scraper](https://github.com/yildirimgoktug/self-healing-scraper) | Learns once how to read a public-tender portal it has never seen, then reads it with no model call, notices when it breaks and repairs itself. MAIN AI Hackathon 2026, 2nd place in the Patterno track (team of 4) | 11 of 18 real portals learned; 24 of 26 recoveries after page changes |
+| phi_guard | Dart package that turns patient rows into safe aggregate statistics and attacks its own output before showing anything. Winner, Bytes & Bites Hackathon (team of 2). Source not public yet | Standard "hide counts below 5" rule leaked 89 of 224 small counts on 62 tables; phi_guard leaked 0, checked over 324 million cases |
 | [cartpole-dqn-generalist](https://github.com/yildirimgoktug/cartpole-dqn-generalist) | One DQN agent for CartPole pole lengths 0.4 to 1.8, five training strategies, 25 seeded runs | Reward shaping: mean test score 1,877 → 10,761 |
 | [popcorn-rag-movie-search](https://github.com/yildirimgoktug/popcorn-rag-movie-search) | Fully local RAG movie search over 10,800+ films: LlamaIndex, pgvector, Ollama (team of 4) | [Reranking experiment](https://github.com/yildirimgoktug/popcorn-rag-movie-search/tree/goktug/rerank-experiment/experiments/rerank): top-1 retrieval 36% → 80% |
 | [cooker-ai-recipe-voice-agent](https://github.com/yildirimgoktug/cooker-ai-recipe-voice-agent) | Spoken recipe recommender: Whisper, BERT intent/slot model, MARBEL dialogue manager, Prolog (team of 5) | 89.3% intent accuracy |
